@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Imposto de Renda</string>
+    <string name="calcular">CALCULAR</string>
+    <string name="payment">Salário (R$)</string>
+    <string name="monthly_payment">Salário Mensal</string>
+    <string name="spent_label">Gastos com Saúde e Educação</string>
+    <string name="spent_hint">Gastos (R$)</string>
+    <string name="dependents_hint">Dependentes</string>
+    <string name="dependents_label">Nº de Dependentes</string>
+    <string name="title">SEU IMPOSTO DE RENDA MENSAL:</string>
+    <string name="content">R$ 0</string>
+</resources>
